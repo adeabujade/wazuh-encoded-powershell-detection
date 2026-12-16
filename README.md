@@ -1,0 +1,1 @@
+# wazuh-encoded-powershell-detection
