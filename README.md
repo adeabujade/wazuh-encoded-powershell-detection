@@ -52,6 +52,8 @@ Executed a controlled PowerShell test on the Windows 11 endpoint using Base64 en
 
 <img width="871" height="398" alt="image" src="https://github.com/user-attachments/assets/da6f4f3e-cb8a-40f6-97e1-e0076715620f" />
 
+<img width="460" height="394" alt="image" src="https://github.com/user-attachments/assets/5604267f-0313-4b64-b126-98c716b20462" />
+
 
 ## SOC Investigation Workflow
 
