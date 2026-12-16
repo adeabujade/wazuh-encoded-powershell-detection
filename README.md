@@ -31,28 +31,15 @@ This project demonstrates hands-on experience with SIEM monitoring, endpoint tel
 
 Created a custom rule that uses Wazuh's built-in encoded PowerShell detection as its parent rule.
 
-```xml
-<rule id="100100" level="13">
-  <if_sid>92057</if_sid>
-  <description>SOC LAB: Custom alert - encoded PowerShell command detected.</description>
-  <mitre>
-    <id>T1059.001</id>
-  </mitre>
-  <group>sysmon,powershell,encoded_command,</group>
-</rule>
-```
+<img width="376" height="79" alt="image" src="https://github.com/user-attachments/assets/af1a5f45-5fa9-4e05-bc39-fa0d4dc5c111" />
+
 
 ## Testing and Validation
 
 Executed a controlled PowerShell test on the Windows 11 endpoint using Base64 encoding.
 
-```powershell
-$command = "Write-Output 'SOC LAB CUSTOM RULE TEST'"
-$encoded = [Convert]::ToBase64String(
-    [Text.Encoding]::Unicode.GetBytes($command)
-)
-powershell.exe -NoProfile -EncodedCommand $encoded
-```
+<img width="500" height="83" alt="image" src="https://github.com/user-attachments/assets/5afb10e5-17d6-4b4f-ad59-4a18666de7a5" />
+
 
 ### Detection Results
 
@@ -62,6 +49,9 @@ powershell.exe -NoProfile -EncodedCommand $encoded
 - Successfully validated the Wazuh configuration.
 - Restarted the Wazuh manager.
 - Confirmed custom alert 100100 appeared in the Wazuh dashboard.
+
+<img width="871" height="398" alt="image" src="https://github.com/user-attachments/assets/da6f4f3e-cb8a-40f6-97e1-e0076715620f" />
+
 
 ## SOC Investigation Workflow
 
