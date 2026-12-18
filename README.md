@@ -88,8 +88,28 @@ Reference: https://attack.mitre.org/techniques/T1059/001/
 
 ## Project Outcome
 
-Successfully implemented and tested a custom Wazuh detection rule for encoded PowerShell execution.
+Successfully developed and tested a custom Wazuh detection rule to identify suspicious PowerShell activity involving encoded commands on a monitored Windows 11 endpoint.
 
-This project demonstrates practical experience with endpoint security monitoring, SIEM detection development, and security alert investigation.
+This project demonstrates hands-on experience with SIEM detection engineering, Windows event monitoring, custom rule development, and security event investigation.
 
-**Note:** Encoded PowerShell is not inherently malicious. Alerts require investigation and contextual analysis.
+### Key Achievements
+
+- **Custom Detection Engineering:** Developed a custom Wazuh detection rule (Rule ID: `100100`) to identify encoded PowerShell execution.
+- **MITRE ATT&CK Mapping:** Mapped the detection to `T1059.001 – Command and Scripting Interpreter: PowerShell`.
+- **Detection Testing:** Generated controlled PowerShell activity using the `-EncodedCommand` parameter to simulate suspicious execution.
+- **Alert Validation:** Confirmed that Wazuh successfully detected the simulated activity and generated a custom security alert.
+- **SIEM Investigation:** Reviewed generated alerts in the Wazuh dashboard and validated detection results.
+
+### Skills Demonstrated
+
+- Wazuh SIEM configuration and custom rule development
+- SIEM detection engineering
+- Windows endpoint monitoring
+- PowerShell security analysis
+- MITRE ATT&CK framework
+- Security event investigation
+- Alert validation and triage
+
+### Final Takeaway
+
+This project provided practical experience developing and validating custom SIEM detection rules to identify suspicious endpoint activity. It strengthened my understanding of how SOC analysts investigate potentially malicious behavior, develop detection logic, and turn security events into actionable alerts.
